@@ -1,0 +1,331 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    /* Shared styles starts form here */
+:root{
+    --primary-color: rgb(255,0,0);
+    --secondary-color: rgba(255, 0, 0, 0.03);
+    --mini-text-color: rgba(7, 2, 17, 0.6);
+}
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+.libertinus-math-regular{
+  font-family: "Libertinus Math", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.flex-space-between{display: flex;justify-content: space-between;}
+.flex-space-around{display: flex;justify-content: space-around;}
+.flex-for-center-align{display: flex;align-items: center; flex-direction: column; justify-content: center;}
+span{
+    color: var(--primary-color);
+}
+/* Body styles starts from here */
+/* Banner design starts from here */
+body{
+    width: 1600px;
+}
+header{
+    width:1320px;
+    margin: 50px 140px;
+}
+.banner{
+    width:1320px;
+    height: 600px;
+    background:url(../images/Banner\ Image.png);
+      background-image: linear-gradient(90deg, #070211 0%, rgba(7, 2, 17, 0) 100%), url(../images/Banner\ Image.png);
+    background-size: cover;
+    text-align: center;
+    border-radius: 10px;
+
+}
+.banner img{
+    width: 100%;
+    height: 100%;
+    opacity: ;
+}
+.banner h4{
+font-size: 32px;
+font-weight: 600;
+color: #ffff;
+}
+.banner h1{
+    font-size: 72px;
+    color: #ffff;
+    margin: 0 300px;
+}
+
+.discount{
+width: 802px;
+height: 806px;
+margin: 0 auto;
+margin-top: 50px;
+text-align: center;
+border-radius: 10px;
+}
+.discount img{
+    height:500px;
+    width: 100%;
+    
+}
+.discount h1{
+    font-size: 88px;
+    color: var(--primary-color);
+    margin: 30px  0;
+}
+.discount h2{
+    font-size: 48px;
+    margin: 0 0 20px 0;
+}
+.discount p{
+    font-size: 24px;
+    color: var(--primary-color);
+}
+
+/* Main section design starts form here */
+main{
+    width:1330px;
+    margin: 0 auto;
+}
+.welcome{
+    width: 100%;
+    height:600px;
+    background-image: linear-gradient(to right, black, white);
+    background: url(../images/Vectorrr.png);
+    background-image: linear-gradient(90deg, #070211 0%, rgba(7, 2, 17, 0) 100%), url(../images/Vectorrr.png);
+    background-size: cover;
+    gap: 94.17px;
+    padding: 68.11px 126px;
+    border-radius: 10px;
+}
+.welcome img{
+
+}
+
+
+.welcome h1{
+    font-size: 64px;
+    color:#ffff;
+    margin:57.89px 55px 24px 0 ;
+}
+.welcome p{
+font-size: 18px;
+color:rgba(255, 255, 255, 0.8);
+}
+.welcome h4{
+    font-size:20px;
+    color: #FFFF;
+    margin-top: 48px;
+    margin-left: 32px;
+}
+
+.address{
+    background-image: linear-gradient(to bottom right, rgb(255,231,231), #FFFF);
+    height: 482px;
+    width: 100%;
+    text-align: center;
+    margin: 120px  0;
+    border-radius: 10px;
+}
+.address h3{
+    font-size: 32px;
+    margin:10px auto;
+}
+.address span{
+    color:var(--primary-color);
+}
+.join-now{
+    background-color: var(--primary-color);
+    margin-top: 48px;
+    padding: 16px 32px;
+    border: none;
+    color: #ffff;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 8px;
+}
+.advertising{
+    gap: 70px;
+    align-items: center;
+    border-radius: 10px;
+}
+.child-1{
+    width:33%;
+}
+.child-1 h4, .product-content h4{
+    margin-bottom: 16px;
+    color: var(--primary-color);
+    font-size: 24px;
+    font-weight:600;
+}
+.child-1 h2, .product-content h2{
+    font-size: 48px;
+    margin-bottom: 22px;
+}
+.child-1 p, .child-3 p{
+    color: var(--mini-text-color);
+    line-height:32px;
+    font-size: 20px;
+}
+.child-image{
+  width: 463px;
+  height: 463px;
+   border:10px solid rgb(255,0,0);
+   text-align: center;
+   border-radius: 50%;
+   padding:20px;
+}
+.child-image img{
+    width: 100%;
+    height: 100%;
+}
+.child-3{
+    width:25%;
+}
+.child-3 h2{
+    font-size:48px;
+    font-weight:700px;
+    margin-bottom: 16px;
+    color:var(--primary-color);
+}
+.child-3 img{
+    height: 140px;
+    width: 140px;
+    margin-top:43px;
+}
+.holiday{
+    height: 986.07px;
+    width: 100%;
+    background-color:aqua;
+    margin: 120px 0;
+    background: url(../images/Rectangle\ 2.png);
+    background-repeat: no-repeat;
+    background-position:bottom;
+    text-align: center;
+    border-radius: 10px;
+}
+.content h4{
+    font-size: 24px;
+    font-weight:600px;
+}
+.content h1{
+    font-size: 72px;
+    margin:16px;
+}
+.content p{
+    font-size: 20px;
+    color: var(--mini-text-color);
+    margin:0 266px;
+    line-height: 32px;
+}
+.holiday .image{
+    margin-top: 100px;
+}
+.holiday-image-1{
+   width:674.82px;
+    height:577.96px;
+}
+.holiday-image-2{
+    width: 305.69px;
+    height:305.69px;
+}
+
+
+.product-content p{
+     color: var(--mini-text-color);
+    line-height:32px;
+    font-size: 20px;
+    margin:0 564px 48px 0;
+    border-radius: 10px;
+
+}
+.product-card{
+    gap:24px;
+    flex-wrap: wrap;
+}
+.child-card{
+    height:450px;
+    width:424px;
+    border-radius: 14px;
+    box-shadow: 0 2px 5px 5px #dddd;
+}
+.subscribe{
+    height:616px;
+    margin: 120px 0;
+    border-radius: 10px;
+    text-align: center;
+    background: linear-gradient(to right, rgb(255,231,231), #FFFF);
+}
+.subscribe img{
+    height: 150px;
+    width: 150px;
+
+}
+.subscribe h2{
+    font-size: 48px;
+    margin: 40px 0 0 0;
+}
+.subscribe p{
+    margin:22px 0 0 0;
+    padding: 0 212px;
+}
+.input-filed{
+    height:72px;
+    width:648px;
+    text-align: center;
+    justify-content:center;
+    margin: 48px;
+    border: none;
+    border-left:1px solid #DDDD;
+    border-bottom-left-radius:100%;
+}
+.subscribe input{
+    padding: 25px  30px;
+    width:80%;
+    border:1px solid #dddd;
+    border-bottom-left-radius:50px;
+    border-top-left-radius:50px;
+    font-size:18px;
+}
+.subscribe button{
+    width: 20%;
+    border:1px solid #dddd;
+    border-bottom-right-radius:50px;
+    border-top-right-radius:50px;
+    background-color: var(--primary-color);
+    font-size: 20px;
+    color:#FFFF;
+    text-align: center;
+}
+
+
+footer{
+    height:100%;
+    height:609px;
+    background-color:#070211;
+    padding:120px 150px;
+}
+footer p{
+    font-size: 24px;
+    color: #FFFF;
+    margin: 50px 0;
+    line-height: 40px;
+}
+.footer-child{
+    width:375px;
+    text-align: left;
+}
+.footer-2{
+    text-align: center;
+}
+.footer-2 i{
+    font-size:64px;
+    padding:40px 24px;
+}
+
+.hr-line{
+
+    border:1px solid rgba(255, 255, 255, 0.15);
+}
